@@ -9,7 +9,7 @@ from guardrails.output_guard import clean_output
 from mlops.monitoring import monitor
 from datetime import datetime
 app=FastAPI(title="Synthetic Order Intelligence API")
-app.add_middleware(CORSMiddleware, allow_origins=["http://localhost:5173", "http://127.0.0.1:5173"], allow_credentials=True, allow_methods=["*"], allow_headers=["*"])
+app.add_middleware(CORSMiddleware, allow_origins=["http://localhost:5173", "http://127.0.0.1:5173", "https://zomato-page-1.onrender.com"], allow_credentials=True, allow_methods=["*"], allow_headers=["*"])
 eta_model=None; cancel_model=None; threshold=.5     
 class Order(BaseModel):
     customer_id: int
