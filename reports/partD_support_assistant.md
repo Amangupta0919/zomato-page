@@ -1,0 +1,2 @@
+# Part D — Support assistant
+Local deterministic triage/retrieval stub used; no network model/API key. Ticket triage accuracy on 100 fixed tickets=0.820. Help-centre corpus documents=18; longest indexed string=142 chars. Retrieval ranks for 16 golden questions: `['miss', 'miss', 3, 1, 'miss', 1, 1, 'miss', 1, 'miss', 2, 1, 1, 1, 3, 'miss']`. Dense retrieval is TF-IDF cosine stand-in, not a sentence-transformer embedding; cross-encoder reranking is not used. OOS set has 8 near/far-domain questions. Guardrail refusal phrase is exact.
